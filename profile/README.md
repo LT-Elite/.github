@@ -1,7 +1,7 @@
 <img src="https://lt-elite.github.io/assets/readme/hero.svg" alt="Build. Host. Automate." width="100%">
 
 <p align="center">
-  <a href="https://tech-confort.store"><img src="https://img.shields.io/badge/tech--confort.store-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="tech-confort.store"></a>
+  <a href="https://tech-confort.site"><img src="https://img.shields.io/badge/tech--confort.site-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="tech-confort.site"></a>
   <img src="https://img.shields.io/badge/Maintenance_informatique-0B1220?style=for-the-badge&logo=windowsterminal&logoColor=60A5FA" alt="Maintenance informatique">
   <img src="https://img.shields.io/badge/100%25_auto--h%C3%A9berg%C3%A9-0B1220?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="100 % auto-hébergé">
   <img src="https://img.shields.io/badge/CI%2FCD-0B1220?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="CI/CD">
@@ -9,7 +9,7 @@
 
 <br>
 
-<a href="https://tech-confort.store">
+<a href="https://tech-confort.site">
   <img src="https://lt-elite.github.io/assets/readme/techconfort.svg" alt="Tech Confort — maintenance informatique et services numériques" width="100%">
 </a>
 
@@ -23,7 +23,13 @@
 
 ## 🚀 Projets
 
-<img src="https://lt-elite.github.io/assets/readme/projects.svg" alt="Projets : Le Baiser de la Mariée, Praetorian, Tech Confort, TechRider" width="100%">
+<img src="https://lt-elite.github.io/assets/readme/projects.svg" alt="Nos projets les plus actifs, classés automatiquement" width="100%">
+
+<sub>Les six projets les plus actifs sur 12 semaines, classés automatiquement.</sub>
+
+## 👥 Équipe
+
+<img src="https://lt-elite.github.io/assets/readme/team.svg" alt="L'équipe LT : Mathmaff, Jack H, Curl2z, romainred1825, HumanQueen" width="100%">
 
 ## 🛠️ Comment on travaille
 
@@ -41,4 +47,4 @@
     <img src="https://github.com/LT-Elite/.github/raw/main/assets/mark-bleu-nuit.png" alt="Logo" height="52">
   </picture>
 </p>
-<p align="center"><sub>Build. Host. Automate. · <a href="https://tech-confort.store">tech-confort.store</a></sub></p>
+<p align="center"><sub>Build. Host. Automate. · <a href="https://tech-confort.site">tech-confort.site</a></sub></p>
