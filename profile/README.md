@@ -15,12 +15,6 @@
 
 <br>
 
-## ⚡ En direct
-
-<img src="https://lt-elite.github.io/assets/readme/activity.svg" alt="Activité : commits, carte de contributions et derniers commits" width="100%">
-
-<sub>Actualisé automatiquement toutes les 30 minutes. Les détails sensibles restent privés.</sub>
-
 ## 🚀 Projets
 
 <img src="https://lt-elite.github.io/assets/readme/projects.svg" alt="Nos projets les plus actifs, classés automatiquement" width="100%">
@@ -30,6 +24,12 @@
 ## 👥 Équipe
 
 <img src="https://lt-elite.github.io/assets/readme/team.svg" alt="L'équipe LT : Mathmaff, Jack H, Curl2z, romainred1825, HumanQueen" width="100%">
+
+## ⚡ En direct
+
+<img src="https://lt-elite.github.io/assets/readme/activity.svg" alt="Activité : commits, carte de contributions et derniers commits" width="100%">
+
+<sub>Actualisé automatiquement toutes les 30 minutes. Les détails sensibles restent privés.</sub>
 
 ## 🛠️ Comment on travaille
 
