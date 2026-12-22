@@ -37,7 +37,7 @@
 
 ## 🧰 Stack
 
-<img src="https://lt-elite.github.io/assets/readme/stack.svg" alt="TypeScript, Node.js, Next.js, React, Tailwind CSS, Go, Python, Bun, Electron, MariaDB, Redis, Docker, nginx, Proxmox, Cloudflare, GitHub Actions, Stripe, Discord API, Blender, Playwright, Linux" width="100%">
+<img src="https://lt-elite.github.io/assets/readme/stack.svg" alt="TypeScript, Node.js, Next.js, React, Tailwind CSS, Go, Python, Bun, Electron, MariaDB, Redis, Docker, nginx, Proxmox, Cloudflare, GitHub Actions, Stripe, Discord API, Blender, Playwright, Linux, FastAPI, SQLite, FFmpeg, OpenCV" width="100%">
 
 <br><br>
 
